@@ -1,0 +1,78 @@
+/* For the page's shape to look more orderly */
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Courier New;
+	margin: 0;
+}
+/*Added a focus outline to the links and buttons.*/
+a:focus, button:focus {
+	outline: 4px solid saddlebrown;
+}
+
+/*I changed the overall text font to Times New Roman and  for wider accessibility. */
+h1 {
+	background-color: DarkGoldenRod;
+	color: Black;
+	padding: 30px;
+	text-align: center;
+	margin: 0;
+	font-family: 'Times New Roman', Times, serif;
+}
+
+h2 {
+	font-family: 'Times New Roman', Times, serif;
+}
+/* I changed the font size to 22px to make it easier to read.*/
+p {
+	font-family: 'Times New Roman', Times, serif;
+	font-size: 22px;
+}
+
+/* I chose Flexbox for this as it seems fitting for the simpler layout i'm going for here. 
+Also centered the navigation links.*/
+.navigation {
+	display: flex;
+	justify-content: center;
+	background-color:gainsboro;
+}
+/*Added the line-height property to the flexboxes*/
+.navigation-links {
+	text-align: center;
+	line-height: 1.6;
+	font-family: 'Times New Roman', Times, serif;
+}
+
+.container {
+	display: flex;
+	flex-wrap: wrap;
+	text-align: center;
+	line-height: 1.6;
+	font-family: 'Times New Roman', Times, serif;
+}
+/* Changed the sidebar background color to make the text more readable.*/
+.sidebar {
+	flex: 20%;
+	background-color: greenyellow;
+	padding: 20px;
+	font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;	
+	line-height: 1.6;
+}
+/*Changed the content color to palegoldenrod*/
+.content {
+	flex: 70%;
+	background-color: palegoldenrod;
+	line-height: 1.6;
+	font-family: 'Times New Roman', Times, serif;
+}
+
+footer {
+	padding: 10px;
+	text-align:left;
+	background-color:gainsboro;
+	font-family: 'Times New Roman', Times, serif;
+	line-height: 1.6;
+}	

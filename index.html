@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!--Added the lang to the html and fixed the missing body -->
+<html lang="en">
+<head>
+<link rel="stylesheet" href="style.css">
+<title>Monthly Events</title>
+</head>
+<body>
+<header>
+<h1 id="start">Events Of The Month In Pennsylvania <br>
+<img class="Flag" src="https://cdn.britannica.com/29/3429-050-0A641390/Pennsylvania-state-flag-William-Penn-blue-coat-1777.jpg" alt="Flag of Pennsylvania" width=50%></h1>
+</header>
+<!--Redid the navigation links to supply better instructions for what to click and what clicking on the links will do.-->
+<div class="navigation">
+<div class="navigation-links">
+<h2> Click the following links below to skip to the corresponding event on the webpage.
+<nav>
+<br>
+<!--Added the label and button elements to the page links.-->
+<label for="flower">To skip to the Philadelphia Flower Show event:</label>
+<button id="flower"><a href="#first">Click Here</a></button> <br>
+<label for="founding">To skip to the America's Founding event:</label>
+<button id="founding"><a href="#second">Click Here</a></button> <br>
+<label for="franklin">To skip to the Winter in Franklin Square event:</label>
+<button id="franklin"><a href="#third">Click Here</a></button> <br>
+<label for="pageend">To skip to the end of the page:</label>
+<button id="pageend"><a href="#end">Click Here</a></button> <br>
+</h2>
+</nav>
+</div>
+</div>
+<!--Updated to make the the links themselves more understandable in their purpose and also make their appearance less cluttered.
+Added Aside element. -->
+<div class="container">
+ <div class="sidebar">
+   <aside>
+ <h2>About This Site</h2>
+ <p class="sidebar-text">Hello and welcome to the site. This is a small collection of events occuring this month in city of Philly. 
+ I hope you enjoy and maybe even find something interesting you haven't heard of yet.
+ Tbe events seen here where all found through this neat article you can reach by clicking the link below. <br>
+ <br>
+ <label for="guidetophilly">To visit the February Fun in Philly: Local Events Not to Miss in 2026 article:</label>
+ <button id="guidetophilly"><a href="https://guidetophilly.com/february-in-philly/">Click This Link</a> </button> <hr>
+ <br/> Here are links to the websites hosting more information of the events.
+ <br>
+ <br>
+ <label for="flowersite">To Go to the Philadelphia Flower Show Website:</label>
+ <button id="flowersite"><a href="https://phsonline.org/the-flower-show">Click This Link</a></button> <br>
+ <br>
+ <label for="foudningsite">To go to the America's Founding Exhibit Website:</label>
+ <button id="foundingsite"><a href="https://constitutioncenter.org/museum/exhibits-programs/americas-founding">Click This Link</a></button> <br>
+ <br>
+ <label for="wintersite">To go to the Winter in Franklin Park Website:</label>
+ <button id="wintersite"><a href="https://historicphiladelphia.org/events/winter-in-franklin-square/">Click This Link</a></button>
+ </p>
+   </aside>
+ </div>
+
+<!--Rearranged all the main body text to the top and redid all of the ticket link text.-->
+<div class="content">
+<!-- I already tend to hear about the flower show more or less every year so I decided to use this as an opportunity to get a closer look. -->
+ <h2 id="first">PHS Philadelphia Flower Show</h2>
+ <img src="https://www.visitphilly.com/wp-content/uploads/2025/12/Philadelphia-Flower-Show-photo-by-MHorell-2200x1237px.jpg" alt="Photo of the Flower Show" width=50%>
+ <p>
+ First up is the 2026 PHS Philadelphia Flower show coming into its 197th year with the theme Rooted: Origins of American Gardening.
+ Which is said to be having a focus on the culturual and horticultural inspirations and traditions that give a look into how American Gardening had grown <!-- Pun intended --> from it's diverse cultural history and the personal stories involved therein.
+   <br>
+   <br>
+   PHS Members' Only Preview Day: February 27th: 12:00pm to 4:00pm <br>
+    <br>
+ PHS Members' Only Preview Hours: 9:00 to 10:00am <br>
+ <br>
+ General Public Hours: February 28th to March 1st from 10:00am to 8:00pm <br>
+ March 6th to 8th 10:00am to 6:00pm <br><!--Replaced instances of the - symbol with the word to and added 'th' and 'st' at the end of specific numbered dates when necessary. Also fixed mistakes in dates and hours compared to the original site.-->
+ <br>
+ Location: 1101 Arch Street, Philadelphia, PA 19107 <br>
+ <br>
+ <label for="flowerticket">To visit the ticket site:</label>
+<button id="flowerticket"><a href="https://phsonline.org/the-flower-show/tickets">Click This Link</a></button>
+ <!--Used more breaks in the information listing sections to try and reduce visual clutter in the webpage overall. Also updated the text for the ticket page links to make the function clearer.-->
+ <br>
+ <br>
+ </p>
+ <hr>
+ <!-- It never hurts to show some info about a chance to learn or be reminded of America's History especially with it being the 250th anniversary and all that. I was a bit surprised to see it being a permanent addition. -->
+ <h2 id="second">America's Founding</h2>
+ <img src="https://constitutioncenter.org/images/uploads/callout/explore-a250-card.jpg" alt="Image of the National Constitution Center celebrating America's 250th anniversary" width="40%">
+ <p>For the President's Day opening weekend and the 250th anniversary of America explore The National Constitution Center's new permanent gallery. Using rare artifacts, immersive environments, and digital interactive elements to take you on a journey through a time of tension with Great Britain to the signing of the Constitution and Bill of Rights upon which our Nation and Government rely.
+ <br>
+ <br>
+   Date: February 13th, 2026 <br>
+    <br>
+ Time: Wednesday to Sunday, 10:00 a.m. to 5:00 p.m. <br>
+ <br>
+ Location:525 Arch Street, Philadelphia, PA 19106 <br>
+ <br>
+ <label for="foundingticket">To visit the ticket site:</label>
+ <button id="foundingticket"><a href="https://constitutioncenter.org/tickets">Cick This Link</a></button>
+ <br>
+ <br>
+ 
+ </p>
+ <hr>
+ <!-- For This Last one I found it neat that there's still some winter festivities and thud chose this to share -->
+ <h2 id="third">Winter in Franklin Square</h2>
+ <img src="https://historicphiladelphia.org/wp-content/uploads/2026/01/Winter_In_Franklin_Square_Fulton_Bank-Logo-819x1024.webp" alt="Logo for Winter in Franklin Square By Fulton Bank" width=30%>
+ <p>
+ From being able to view one of Philly's premier winter light shows, playing some valentine's themed mini golf, to even street curling Winter in Franklin Square is likely to have at least one thing catch your eye. Then After the fact you can relax and warm up at Frosty's Fireside Lodge inside of their heated tent with one of their seasonal winter beverages to enjoy. You could even take the drinks over to the street curling rinks or one of the fire pits as another way to stave off any chill you might feel.
+ <br>
+ <br>
+   Date: January 8th to February 28th, 2026 <br>
+    <br>
+ Time: Thursday to Sunday,  10:00 a.m. to 9:00 p.m. <br>
+ <br>
+ Location: Franklin Square, 200 N 6th Street, Philadelphia, PA 19106 <br>
+ <br>
+ <br>
+ <label for="minigolf">To visit the Chilly Pilly Mini Golf ticket site:</lavel>
+ <button id="minigolf"><a href="https://hpi.ticketapp.org/portal/product/167">Click This Link</a></button> <br>
+ <br>
+ <label for="rinka">To visit the Street Curling lane reservation site for rink a:</label>
+<button id="rinka"><a href="https://hpi.ticketapp.org/portal/product/103">Click This Link</a></button>
+ <br>
+ <label for="rinkb">To visit the lane reservation site for rink b:</label>
+ <button id="rinkb"><a href="https://hpi.ticketapp.org/portal/product/104">Click This Link</a></button>
+ <br>
+ <br>
+ The Electric Spectacle Light Show requires no tickets or registration.
+ <br>
+ <br>
+ </p>
+</div> 
+</div>
+<!-- footer -->
+<footer>    
+<h3 id="end">
+<nav>
+<label for="pagestart">To return to the start of the page:</label> <button id="pagestart"><a href="#start">Click Here</a></button>
+</nav>
+</h3>
+</footer>
+
+</body>
+</html>
